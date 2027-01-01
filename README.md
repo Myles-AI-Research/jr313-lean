@@ -1,5 +1,7 @@
 # Two Lean proofs of Jentzen and Riekert’s Conjecture 3.13
 
+[简体中文](README.zh.md)
+
 Suppose you can get closer and closer to the lowest possible error with ten hidden units, but no ten-unit network reaches it. Could an eleventh unit push that limit lower? **Yes, whenever the limit is positive**, under the assumptions of [Jentzen and Riekert, arXiv:2402.05155v1, p. 15](https://arxiv.org/pdf/2402.05155v1#page=15).
 
 [Corollary 3.12](https://arxiv.org/pdf/2402.05155v1#page=15) covers the case where a best network exists. These two proofs remove that requirement for a single hidden layer with a discriminatory activation. The conclusion concerns what the architecture can approximate. It gives no minimum size for the gain that works for all targets.
